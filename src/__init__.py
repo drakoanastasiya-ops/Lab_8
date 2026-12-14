@@ -46,4 +46,6 @@ Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
 
+Anastasiya Drako - co-author, documentation improvements
+
 """
